@@ -23,7 +23,7 @@ export default function AppLayout({ children }: { children: ReactNode }) {
           <div className="flex w-full items-center justify-between">
               <Logo className="md:hidden" />
             <span className="hidden md:inline-block text-sm text-muted-foreground">
-              Olá, Usuário RifaZap
+              Olá, Admin RifaZap
             </span>
             <Button variant="outline" size="sm" asChild>
               <Link href="/">

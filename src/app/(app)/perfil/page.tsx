@@ -32,11 +32,11 @@ export default function PerfilPage() {
             <form className="space-y-4">
               <div className="space-y-2">
                 <Label htmlFor="name">Nome</Label>
-                <Input id="name" defaultValue="Usuário RifaZap" />
+                <Input id="name" defaultValue="Admin RifaZap" />
               </div>
               <div className="space-y-2">
                 <Label htmlFor="email">Email</Label>
-                <Input id="email" type="email" defaultValue="usuario@rifazap.com" />
+                <Input id="email" type="email" defaultValue="admin@rifazap.com" />
               </div>
               <Button>Salvar Alterações</Button>
             </form>
