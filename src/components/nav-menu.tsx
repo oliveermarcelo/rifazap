@@ -10,6 +10,7 @@ import {
   History,
   UserCircle,
   ShieldCheck,
+  CreditCard,
 } from 'lucide-react';
 
 import {
@@ -110,6 +111,18 @@ export function NavMenu() {
               <Link href="/perfil">
                 <UserCircle className="shrink-0" />
                 <span className='truncate'>Perfil</span>
+              </Link>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+           <SidebarMenuItem>
+            <SidebarMenuButton
+              asChild
+              isActive={isActive('/meus-planos')}
+              tooltip={{ children: 'Meus Planos', side: 'right' }}
+            >
+              <Link href="/meus-planos">
+                <CreditCard className="shrink-0" />
+                <span className='truncate'>Meus Planos</span>
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
