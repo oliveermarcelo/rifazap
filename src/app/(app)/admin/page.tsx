@@ -7,7 +7,7 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { MoreHorizontal, Users, Megaphone, Send } from 'lucide-react';
+import { MoreHorizontal, Users, Megaphone, Send, ArrowRight } from 'lucide-react';
 import {
   Table,
   TableBody,
@@ -23,6 +23,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
+import Link from 'next/link';
 
 const metricCards = [
   {
@@ -53,13 +54,21 @@ const users = [
 export default function AdminPage() {
   return (
     <>
-      <header>
-        <h1 className="text-3xl font-bold tracking-tight font-headline">
-          Painel do Administrador
-        </h1>
-        <p className="text-muted-foreground mt-1">
-          Gerenciamento global de usuários e estatísticas do sistema.
-        </p>
+      <header className='flex items-center justify-between'>
+        <div>
+            <h1 className="text-3xl font-bold tracking-tight font-headline">
+            Painel do Administrador
+            </h1>
+            <p className="text-muted-foreground mt-1">
+            Gerenciamento global de usuários e estatísticas do sistema.
+            </p>
+        </div>
+        <Button asChild>
+            <Link href="/admin/planos">
+                Gerenciar Planos
+                <ArrowRight />
+            </Link>
+        </Button>
       </header>
 
       <div className="grid gap-6 mt-4 md:grid-cols-3">
